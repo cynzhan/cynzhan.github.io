@@ -1,0 +1,890 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>愚人众all散兵_愚人众执行官的散兵同人志_愚人众全散兵同人设定</title>
+<meta name="description" content="愚人众all散兵专区：汇总愚人众执行官与散兵的同人图文、角色解析、设定梳理与社区投稿，带你读懂愚人众全员散兵同人世界。">
+<meta name="keywords" content="愚人众all散兵,愚人众执行官,散兵同人,愚人众全散兵,愚人众同人志">
+<link rel="canonical" href="https://example.com/yurenzhong-all-sanbing/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="愚人众all散兵｜愚人众执行官与散兵同人志">
+<meta property="og:description" content="愚人众all散兵专区：愚人众执行官与散兵的同人图文、角色解析、设定梳理与社区投稿。">
+<style>
+:root{
+  --brand:#5b3fa8;
+  --brand-2:#8a63d2;
+  --accent:#e0a03c;
+  --ink:#241f33;
+  --ink-soft:#4b4460;
+  --line:#dcd6ec;
+  --bg:#f5f3fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(60,40,120,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.container{width:min(1140px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.15rem;font-weight:800;letter-spacing:.02em;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo span.dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--brand)
+}
+.main-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;color:var(--ink-soft);
+  font-weight:600;font-size:.94rem;transition:.2s
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#efe9fb;color:var(--brand);text-decoration:none}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#2b2145 0%,#4b3387 48%,#6d4bb4 100%);
+  color:#f2eeff;padding:4.2rem 0 4.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(224,160,60,.35),transparent 46%),
+             radial-gradient(circle at 12% 85%,rgba(138,99,210,.45),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.85rem);line-height:1.28;margin:0 0 1rem}
+.hero h1 small{display:block;font-size:.42em;font-weight:500;letter-spacing:.14em;color:#d9c9ff;margin-bottom:.6rem}
+.hero p.lead{font-size:1.05rem;color:#e6ddff;max-width:36em;margin:0 0 1.5rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;transition:.22s;font-size:.96rem
+}
+.btn-primary{background:var(--accent);color:#2b2145}
+.btn-primary:hover{background:#f0b757;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.22);
+  box-shadow:0 18px 50px rgba(0,0,0,.35);transform:rotate(1.2deg)
+}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div{font-size:.86rem;color:#cfc2f5}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.35rem,2.7vw,1.9rem);margin:0 0 .5rem;position:relative;display:inline-block
+}
+.section-head h2::after{
+  content:"";position:absolute;left:0;bottom:-8px;width:56px;height:4px;border-radius:2px;
+  background:linear-gradient(90deg,var(--brand),var(--accent))
+}
+.section-head p{color:var(--ink-soft);margin:.9rem 0 0;max-width:52em}
+.alt{background:#fff}
+
+/* tag filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.6rem}
+.filter-bar .label{font-size:.88rem;color:var(--ink-soft);font-weight:700}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.36rem .95rem;
+  font-size:.88rem;cursor:pointer;color:var(--ink-soft);transition:.2s;font-weight:600
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;flex:1;min-width:220px;max-width:360px;margin-left:auto}
+.search-box input{
+  flex:1;padding:.5rem .85rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.92rem;background:#fff;color:var(--ink)
+}
+.search-box input:focus{border-color:var(--brand-2)}
+.result-hint{font-size:.86rem;color:var(--ink-soft);margin:-.8rem 0 1.4rem}
+
+/* card grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+  box-shadow:0 2px 10px rgba(60,40,120,.05)
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card-media{position:relative;aspect-ratio:16/10;background:#e8e2f8;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(36,31,51,.82);color:#fff;
+  font-size:.74rem;padding:.18rem .6rem;border-radius:999px;font-weight:700
+}
+.card-body{padding:1rem 1.05rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;line-height:1.45}
+.card-body h3 a{color:var(--ink)}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.92rem}
+.card-meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.7rem;font-size:.8rem;color:#7a7194;flex-wrap:wrap}
+.tag{background:#efe9fb;color:var(--brand);border-radius:6px;padding:.1rem .5rem;font-size:.76rem;font-weight:700}
+.actions{display:flex;gap:.5rem;align-items:center;margin-top:.6rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink-soft);transition:.2s;font-weight:600;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:#fdeaea;border-color:#e88;color:#c0392b}
+.act.saved{background:#e8f6ee;border-color:#5bb47c;color:#1d7a45}
+
+/* two column */
+.split{display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.5rem;box-shadow:0 2px 12px rgba(60,40,120,.05)}
+.panel h3{margin-top:0}
+.panel ul{padding-left:1.15rem;color:var(--ink-soft)}
+.panel li{margin-bottom:.5rem}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:3px;background:linear-gradient(#8a63d2,#e0a03c);border-radius:2px}
+.timeline li{position:relative;padding:0 0 1.5rem 2.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:4px;top:.5rem;width:17px;height:17px;border-radius:50%;
+  background:#fff;border:4px solid var(--brand-2)
+}
+.timeline h3{margin:0 0 .25rem;font-size:1.02rem}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.93rem}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+.faq-q:hover{background:#f7f4fe}
+.faq-q .ico{color:var(--brand);font-size:1.15rem;transition:transform .25s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+.faq-a p{margin:0;color:var(--ink-soft);font-size:.94rem}
+
+/* newsletter / submit */
+.cta-band{
+  background:linear-gradient(120deg,#3a2c63,#6b4cb0);color:#f3efff;border-radius:var(--radius);
+  padding:2.2rem 2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center
+}
+.cta-band h2{margin:0 0 .6rem;font-size:1.5rem}
+.cta-band p{margin:0;color:#ddd2fb;font-size:.95rem}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.form-row input{
+  flex:1;min-width:180px;padding:.7rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.1);color:#fff;font-size:.92rem
+}
+.form-row input::placeholder{color:#c8bcf0}
+.form-row input:focus{outline:2px solid var(--accent);border-color:transparent}
+
+/* footer */
+.site-footer{background:#241f33;color:#c9c2dd;padding:2.6rem 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#c9c2dd}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{border-top:1px solid #3a3450;margin-top:1.8rem;padding-top:1rem;color:#8f88a8;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* back to top + toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,18px);opacity:0;
+  background:#241f33;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  transition:.3s;pointer-events:none;z-index:70;box-shadow:var(--shadow)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(28,22,45,.62);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:80
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);max-height:88vh;overflow:auto
+}
+.modal h3{margin:0 0 .8rem}
+.modal p{color:var(--ink-soft);font-size:.94rem}
+.modal textarea,.modal input[type="text"]{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem;font-size:.93rem;
+  font-family:inherit;margin-top:.4rem;color:var(--ink)
+}
+.modal .close-x{float:right;border:0;background:none;font-size:1.3rem;cursor:pointer;color:var(--ink-soft)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{transform:none;max-width:560px}
+  .split{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem .9rem 1rem;box-shadow:0 12px 26px rgba(60,40,120,.12)
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.62rem .8rem}
+  section{padding:2.3rem 0}
+  .hero{padding:2.8rem 0 3.2rem}
+  .hero-stats{gap:1.1rem}
+  .hero-stats strong{font-size:1.25rem}
+  .grid{grid-template-columns:1fr}
+  .search-box{max-width:none;margin-left:0;width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>愚人众all散兵</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="mainnav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="main-nav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#works" aria-current="true">同人作品</a></li>
+        <li><a href="#executives">执行官群像</a></li>
+        <li><a href="#settings">设定梳理</a></li>
+        <li><a href="#timeline">剧情时间线</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">投稿加入</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="hero-title"><small>YURENZHONG · ALL SANBING</small>愚人众all散兵：在至冬的雪与雷之间，重读散兵与执行官们的每一次交锋</h1>
+        <p class="lead">这里收录愚人众all散兵主题的同人图文、角色解析与设定考据。我们以愚人众执行官的视角重新拆解散兵——从人偶之身到执行官之位，从被造物到被选择，把散兵与每一位执行官之间的关系写得更细、更真、更靠近人物本身。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#works">浏览同人作品</a>
+          <a class="btn btn-ghost" href="#settings">开始设定梳理</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>68</strong>篇愚人众all散兵同人</div>
+          <div><strong>11</strong>位执行官视角档案</div>
+          <div><strong>5</strong>条主线关系脉络</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1483664852095-d6cc6870702d?auto=format&fit=crop&w=900&q=70" width="900" height="620" alt="愚人众all散兵主题创作封面：雪原中的人偶与愚人众执行官群像剪影" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="works-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="works-title">愚人众all散兵 · 同人作品精选</h2>
+        <p>全部作品围绕愚人众执行官的群像关系展开，主角始终是散兵。可用标签筛选，也可直接搜索角色名、篇幅或关键词，页面会即时给出结果。</p>
+      </div>
+
+      <div class="filter-bar">
+        <span class="label">标签筛选</span>
+        <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="多托雷" aria-pressed="false">多托雷</button>
+        <button class="chip" data-tag="博士实验室" aria-pressed="false">博士实验室</button>
+        <button class="chip" data-tag="阿蕾奇诺" aria-pressed="false">阿蕾奇诺</button>
+        <button class="chip" data-tag="皮耶罗" aria-pressed="false">皮耶罗</button>
+        <button class="chip" data-tag="哥伦比娅" aria-pressed="false">哥伦比娅</button>
+        <button class="chip" data-tag="长文" aria-pressed="false">长文</button>
+        <div class="search-box">
+          <label for="q" class="sr-only" style="position:absolute;left:-9999px">搜索愚人众all散兵作品</label>
+          <input id="q" type="search" placeholder="搜索角色、标签或标题…" autocomplete="off">
+        </div>
+      </div>
+      <p class="result-hint" id="hint" role="status">当前共显示 6 篇作品。</p>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tags="多托雷 博士实验室 长文">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?auto=format&fit=crop&w=640&q=70" width="640" height="400" alt="愚人众all散兵同人《第七次拆解》：博士实验室手术灯下的散兵人偶" loading="lazy">
+            <span class="card-badge">长文</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#settings">第七次拆解：多托雷与散兵的人偶之躯</a></h3>
+            <p>愚人众all散兵中最锋利的一篇。博士记录每一次改造的编号，散兵记录每一次疼痛的间隔，两条记录在同一天重合。</p>
+            <div class="card-meta"><span class="tag">多托雷</span><span class="tag">博士实验室</span><span>1.2万字</span></div>
+            <div class="actions">
+              <button class="act like" data-base="216">♡ <span class="n">216</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="阿蕾奇诺 长文">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1520962922320-2038eebab146?auto=format&fit=crop&w=640&q=70" width="640" height="400" alt="愚人众all散兵同人《壁炉边的回礼》：阿蕾奇诺与散兵在火光旁对坐" loading="lazy">
+            <span class="card-badge">长文</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#executives">壁炉边的回礼：阿蕾奇诺的谈判桌</a></h3>
+            <p>壁炉之家与散兵的一次对话。阿蕾奇诺不问散兵从哪里来，只问他要带走什么，愚人众all散兵的交锋由此变得克制而有力。</p>
+            <div class="card-meta"><span class="tag">阿蕾奇诺</span><span class="tag">长文</span><span>7800字</span></div>
+            <div class="actions">
+              <button class="act like" data-base="168">♡ <span class="n">168</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="皮耶罗 长文">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=70" width="640" height="400" alt="愚人众all散兵同人《丑角的邀请》：雪夜中皮耶罗向散兵递出任命书" loading="lazy">
+            <span class="card-badge">群像</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#executives">丑角的邀请：散兵入列执行官的那一夜</a></h3>
+            <p>皮耶罗把任命书放在雪地上，散兵没有立刻去捡。愚人众all散兵的开端，其实是一场关于“位置”的谈判。</p>
+            <div class="card-meta"><span class="tag">皮耶罗</span><span class="tag">长文</span><span>9200字</span></div>
+            <div class="actions">
+              <button class="act like" data-base="203">♡ <span class="n">203</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="哥伦比娅 短篇">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=640&q=70" width="640" height="400" alt="愚人众all散兵同人《晚安，愚钝的鸟》：哥伦比娅与散兵在长廊中的夜谈" loading="lazy">
+            <span class="card-badge">短篇</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#executives">晚安，愚钝的鸟：哥伦比娅的夜谈</a></h3>
+            <p>愚人众all散兵里最安静的一篇。哥伦比娅哼着歌，散兵问她在看谁，她没有回答，只是把灯拨暗了一点。</p>
+            <div class="card-meta"><span class="tag">哥伦比娅</span><span class="tag">短篇</span><span>4200字</span></div>
+            <div class="actions">
+              <button class="act like" data-base="141">♡ <span class="n">141</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="多托雷 长文">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=640&q=70" width="640" height="400" alt="愚人众all散兵同人《编号归零》：封存在冰库中的改造档案与散兵的旧日名字" loading="lazy">
+            <span class="card-badge">考据</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#settings">编号归零：被抹掉的那几页档案</a></h3>
+            <p>一份被抽走签名的实验记录。愚人众all散兵的考据向尝试：如果散兵的编号被归零，谁还记得他曾有过名字。</p>
+            <div class="card-meta"><span class="tag">多托雷</span><span class="tag">考据</span><span>1.5万字</span></div>
+            <div class="actions">
+              <button class="act like" data-base="189">♡ <span class="n">189</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="皮耶罗 阿蕾奇诺 群像">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=640&q=70" width="640" height="400" alt="愚人众all散兵群像：至冬圆桌前执行官们与散兵的会议全景插画" loading="lazy">
+            <span class="card-badge">群像</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#timeline">至冬圆桌：一场没有议程的会议</a></h3>
+            <p>执行官圆桌旁多了一个座位。愚人众all散兵群像向：每个人都在评估这个新来的第六席，散兵则只关心谁先开口。</p>
+            <div class="card-meta"><span class="tag">群像</span><span class="tag">皮耶罗</span><span>6600字</span></div>
+            <div class="actions">
+              <button class="act like" data-base="157">♡ <span class="n">157</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="result-hint" id="emptyHint" hidden>没有匹配的作品，换个标签或关键词试试。</p>
+    </div>
+  </section>
+
+  <section id="executives" class="alt" aria-labelledby="exec-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="exec-title">执行官群像：愚人众all散兵里的关系网</h2>
+        <p>把散兵放回愚人众的坐标系里，他与每一位执事者之间的张力都不一样。下面按人物拆分，说明愚人众all散兵群像创作里最值得写的几条关系线。</p>
+      </div>
+
+      <div class="split">
+        <div class="panel">
+          <h3>多托雷 · 造物与造物者</h3>
+          <p>在所有愚人众all散兵的关系里，多托雷与散兵最接近“债主”。散兵的身体里留着博士的手笔，改造、封印、重启，每一道工序都在两者之间留下记号。写这组关系，关键不在于暴力本身，而在于博士从不回避自己做过什么，而散兵也从不请求补偿。同人里常见的处理，是让两人坐在一起核对记录——一笔一笔地对，谁也不肯先把笔放下。</p>
+          <h3>阿蕾奇诺 · 谈判对手</h3>
+          <p>壁炉之家的主人习惯用交换代替施舍。愚人众all散兵中，阿蕾奇诺常被写成唯一能与散兵平视说话的执行官：她给出条件，也接受拒绝。两人的对话锐利、礼貌，几乎没有多余情绪，正因如此，那些偶尔露出的停顿才格外有分量。</p>
+          <h3>皮耶罗 · 职位与资格</h3>
+          <p>丑角把席位交给散兵，是愚人众all散兵群像里最具结构意义的一笔。皮耶罗问的不是散兵愿不愿意，而是散兵是否还愿意有一个位置。任命书、座位、编号，这些意象在创作中反复出现，勾出“被接纳”这件事的复杂质地。</p>
+          <h3>哥伦比娅 · 旁观者的判词</h3>
+          <p>她唱歌、她微笑、她不解释。愚人众all散兵写到哥伦比娅时，常让她扮演那个看得比谁都清楚却不肯说破的人。她的存在让群像获得呼吸感，也让散兵偶尔停下来想一想：自己究竟在为什么而愤怒。</p>
+          <p style="color:#7a7194;font-size:.88rem;margin-bottom:0">以上为基于公开剧情与人设的创作向解读，用于愚人众all散兵同人写作参考。</p>
+        </div>
+        <aside class="panel">
+          <h3>群像写作提示</h3>
+          <ul>
+            <li>让每位执行官先有各自的立场，再谈与散兵的关联。</li>
+            <li>场景尽量具体：实验室、雪道、长廊、圆桌、码头。</li>
+            <li>避免全体一致的敌意，也避免全体一致的温情。</li>
+            <li>散兵的声音要保持独立，他是主角，不是回声。</li>
+            <li>愚人众all散兵的群像感，来自差异，而不是共性。</li>
+            <li>对话短而信息量大，对方最在意的事，就是他们的立场。</li>
+          </ul>
+          <button class="btn btn-primary" id="copyLink" style="width:100%;margin-top:.6rem">复制本页链接</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="settings" aria-labelledby="settings-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="settings-title">设定梳理：愚人众all散兵写作前必须确认的六件事</h2>
+        <p>同人可信度来自设定自洽。以下六条整理，帮助你在动笔前把愚人众all散兵的世界观边界画清楚，避免出现前后矛盾。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-body">
+            <h3>一、人偶的身体规则</h3>
+            <p>散兵不依赖进食与休息，受伤后的修复节奏与常人不同，疼痛可以被记录但不必被服从。写战斗与实验场景时，这一条决定了他的耐受上限在哪里。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>二、执行官的权力层级</h3>
+            <p>席位顺序意味着调度权。愚人众all散兵里，同僚之间不会随意越界干预对方的事务，一旦越界，就构成情节冲突的正当理由。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>三、至冬的气候与地理</h3>
+            <p>雪、冰、长廊、蒸汽与炉火，是至冬最容易辨识的日常意象。场景越冷，人物之间的靠近越有说服力。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>四、散兵的语言习惯</h3>
+            <p>他说话带刺、用词精准、不轻易承认在意。给他写台词时，先删掉所有解释情绪的句子，剩下的往往才是他真正会说的话。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>五、称呼与称呼的转变</h3>
+            <p>从“容器”“实验体”到“第六席”，称呼的变化本身就是关系进度条。愚人众all散兵的许多好场面，都建立在一句称呼的改写上。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>六、群像不等同于平均</h3>
+            <p>群像写作不是让每个人说一句台词。让一部分执行官保持沉默、缺席或反对，愚人众all散兵的关系网才会显得真实。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" class="alt" aria-labelledby="tl-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="tl-title">愚人众all散兵 · 剧情时间线</h2>
+        <p>按创作与剧情发展的顺序，梳理散兵与愚人众之间几次关键交汇，便于写作时定位人物状态。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>被造出之后</h3>
+          <p>人偶获得自我意识的那一刻，尚未拥有名字，也尚未拥有去处。愚人众all散兵的所有故事，都要回到这个“没有位置”的原点。</p>
+        </li>
+        <li>
+          <h3>与多托雷的第一次会面</h3>
+          <p>改造与记录从此开始。博士对他的态度是研究者的兴趣，这份冷静比任何敌意都更令人难以招架。</p>
+        </li>
+        <li>
+          <h3>流浪与徘徊</h3>
+          <p>散兵在离开与抵达之间反复试探。这个阶段适合写他与其他执行官零散的、不完整的相遇，留下大量空白。</p>
+        </li>
+        <li>
+          <h3>皮耶罗递出席位</h3>
+          <p>第六席的任命，是愚人众all散兵最重要的转折点。从这一夜起，他有了编号、有了同僚，也有了无法摆脱的立场。</p>
+        </li>
+        <li>
+          <h3>圆桌与协作</h3>
+          <p>任务调度、情报交换、相互试探。执行官们开始把他当作一个可用的人，而非一件行李，这也是群像最热闹的阶段。</p>
+        </li>
+        <li>
+          <h3>重逢与清算</h3>
+          <p>旧账被逐条翻开。愚人众all散兵的尾声里，散兵最终要回答的问题始终是：他站在谁的那一边。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faq-title">常见疑问</h2>
+        <p>关于愚人众all散兵主题的常见问题，点击展开查看答案。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">什么是“愚人众all散兵”？<span class="ico" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>指以散兵为核心、围绕愚人众执行官整体群像展开的同人创作方向。重点在于散兵与多位执行官之间的关系交错，而非单一配对。愚人众all散兵强调群像感与人物立场差异。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">不看原作剧情能读这些同人吗？<span class="ico" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>可以，但建议先看完本篇的“设定梳理”与“剧情时间线”两节。愚人众all散兵作品中的冲突多来自人物立场与过往经历，了解基础脉络后阅读体验更完整。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">这些作品是官方设定吗？<span class="ico" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>不是。本页内容为同人创作与创作向解读，与官方设定无关。愚人众all散兵的同人表达会有合理的二次延伸，请与官方剧情区分看待。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何投稿自己的愚人众all散兵作品？<span class="ico" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>点击页面中的“我要投稿”按钮即可打开投稿入口，填写标题与简介后提交，我们会在审阅后回复。欢迎长文、短篇、考据与插画脚本。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">页面上的点赞与收藏会保存吗？<span class="ico" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>目前点赞与收藏状态保存在你的浏览器本地，刷新页面后仍会保留，用于记录你对愚人众all散兵作品的偏好。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="join-title">加入愚人众all散兵创作社区</h2>
+          <p>订阅更新，第一时间获取新作与设定考据；也可以直接投稿，把你写下的散兵与执行官群像放进这份名录里。</p>
+          <form class="form-row" id="subForm">
+            <label for="email" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input id="email" type="email" placeholder="你的邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅更新</button>
+          </form>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.8rem">
+          <button class="btn btn-ghost" id="openSubmit" style="width:100%">我要投稿</button>
+          <button class="btn btn-ghost" id="openReport" style="width:100%">问题反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>愚人众all散兵</h3>
+        <p style="margin:0;color:#a9a2c2;font-size:.88rem">聚焦散兵与愚人众执行官群像的同人创作站点，提供作品、设定梳理与创作交流。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#works">同人作品精选</a></li>
+          <li><a href="#executives">执行官群像</a></li>
+          <li><a href="#settings">设定梳理</a></li>
+          <li><a href="#timeline">剧情时间线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关内容</h3>
+        <ul>
+          <li><a href="#settings">多托雷与散兵的改造记录</a></li>
+          <li><a href="#executives">阿蕾奇诺的谈判桌</a></li>
+          <li><a href="#timeline">皮耶罗的席位任命</a></li>
+          <li><a href="#faq">社群常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">订阅更新</a></li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#join">问题反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 愚人众all散兵 · 同人创作与设定整理</span>
+      <span>本站为同人爱好站点，内容与官方无关</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="close-x" data-close aria-label="关闭投稿窗口">×</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>填写作品标题与简介，我们会在审阅后与你联系。主题请围绕愚人众all散兵展开。</p>
+    <label for="stTitle" style="font-size:.86rem;color:#4b4460">作品标题</label>
+    <input id="stTitle" type="text" placeholder="例：第七次拆解">
+    <label for="stDesc" style="font-size:.86rem;color:#4b4460">作品简介</label>
+    <textarea id="stDesc" rows="4" placeholder="简要介绍人物关系与篇幅…"></textarea>
+    <div style="margin-top:1rem;display:flex;gap:.6rem;flex-wrap:wrap">
+      <button class="btn btn-primary" id="submitOk">提交投稿</button>
+      <button class="btn" data-close style="border-color:#dcd6ec;color:#4b4460">稍后再说</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <button class="close-x" data-close aria-label="关闭反馈窗口">×</button>
+    <h3 id="reportTitle">问题反馈</h3>
+    <p>发现内容错误、设定偏差或页面问题，欢迎告诉我们，我们会尽快处理。</p>
+    <label for="rpDesc" style="font-size:.86rem;color:#4b4460">问题描述</label>
+    <textarea id="rpDesc" rows="4" placeholder="请描述你遇到的问题…"></textarea>
+    <div style="margin-top:1rem;display:flex;gap:.6rem;flex-wrap:wrap">
+      <button class="btn btn-primary" id="reportOk">提交反馈</button>
+      <button class="btn" data-close style="border-color:#dcd6ec;color:#4b4460">取消</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"愚人众all散兵",
+      "url":"https://example.com/yurenzhong-all-sanbing/",
+      "inLanguage":"zh-CN",
+      "description":"愚人众all散兵专区：愚人众执行官与散兵的同人图文、角色解析、设定梳理与社区投稿。"
+    },
+    {
+      "@type":"Brand",
+      "name":"愚人众all散兵",
+      "description":"聚焦散兵与愚人众执行官群像的同人创作与设定整理站点。",
+      "url":"https://example.com/yurenzhong-all-sanbing/"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('mainnav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var hint = document.getElementById('hint');
+  var emptyHint = document.getElementById('emptyHint');
+  var qInput = document.getElementById('q');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = qInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchTag = (activeTag === '全部') || tags.indexOf(activeTag.toLowerCase()) > -1;
+      var matchQ = !q || tags.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var ok = matchTag && matchQ;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    hint.textContent = '当前共显示 ' + shown + ' 篇作品。';
+    emptyHint.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  qInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var base = parseInt(btn.getAttribute('data-base'), 10);
+      if(btn.classList.toggle('liked')){
+        n.textContent = base + 1;
+        showToast('已为这篇愚人众all散兵作品点赞');
+      }else{
+        n.textContent = base;
+        showToast('已取消点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.toggle('saved')){
+        btn.textContent = '★ 已收藏';
+        showToast('已加入你的愚人众all散兵收藏夹');
+      }else{
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      var done = function(){ showToast('链接已复制，快去分享愚人众all散兵吧'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); done(); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    if(!email){ showToast('请填写邮箱地址'); return; }
+    subForm.reset();
+    showToast('订阅成功，新作更新会第一时间通知你');
+  });
+
+  /* 弹窗 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    m.classList.add('show');
+    var f = m.querySelector('input, textarea');
+    if(f) f.focus();
+  }
+  function closeModals(){
+    document.querySelectorAll('.modal-mask').forEach(function(m){ m.classList.remove('show'); });
+  }
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('openReport').addEventListener('click', function(){ openModal('reportModal'); });
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', closeModals);
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeModals(); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModals();
+  });
+  document.getElementById('submitOk').addEventListener('click', function(){
+    var t = document.getElementById('stTitle').value.trim();
+    if(!t){ showToast('请填写作品标题'); return; }
+    document.getElementById('stTitle').value = '';
+    document.getElementById('stDesc').value = '';
+    closeModals();
+    showToast('投稿已提交，感谢你的愚人众all散兵创作');
+  });
+  document.getElementById('reportOk').addEventListener('click', function(){
+    var d = document.getElementById('rpDesc').value.trim();
+    if(!d){ showToast('请描述你遇到的问题'); return; }
+    document.getElementById('rpDesc').value = '';
+    closeModals();
+    showToast('反馈已收到，我们会尽快核查');
+  });
+
+  /* 导航高亮 */
+  var sections = ['works','executives','settings','timeline','faq','join'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140, current = sections[0];
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      a.setAttribute('aria-current', a.getAttribute('href') === '#' + current ? 'true' : 'false');
+    });
+  }, {passive:true});
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
